@@ -1,0 +1,9 @@
+﻿colonne,nom_francais,description,type,unite,valeurs,valeurs_manquantes
+species,Espèce,Espèce du manchot. Cachée aux algorithmes de clustering et utilisée seulement pour vérifier les groupes trouvés.,catégorie,,Adelie = manchot Adélie (152) ; Chinstrap = manchot à jugulaire (68) ; Gentoo = manchot papou (124),0
+island,Île,Île de l'archipel Palmer (Antarctique) où le manchot a été observé.,catégorie,,Biscoe (168) ; Dream (124) ; Torgersen (52),0
+bill_length_mm,Longueur du bec,Longueur de l'arête supérieure du bec (culmen).,nombre décimal,mm,"32,1 à 59,6",2
+bill_depth_mm,Hauteur du bec,Hauteur (épaisseur verticale) du bec.,nombre décimal,mm,"13,1 à 21,5",2
+flipper_length_mm,Longueur de la nageoire,Longueur de la nageoire (aile).,nombre entier,mm,172 à 231,2
+body_mass_g,Masse,Masse corporelle du manchot.,nombre entier,g,2700 à 6300,2
+sex,Sexe,Sexe du manchot.,catégorie,,female = femelle (165) ; male = mâle (168),11
+year,Année,Année de l'observation.,nombre entier,année,2007 (110) ; 2008 (114) ; 2009 (120),0
