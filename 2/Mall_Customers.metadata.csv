@@ -1,0 +1,6 @@
+﻿colonne,nom_francais,description,type,unite,valeurs,valeurs_manquantes
+CustomerID,Numéro de client,Identifiant du client. Non utilisé pour le clustering.,nombre entier,,1 à 200,0
+Gender,Genre,"Genre du client. Non utilisé pour le clustering (ce n'est pas un nombre), regardé seulement après coup.",catégorie,,Female = femme (112) ; Male = homme (88),0
+Age,Âge,Âge du client. Utilisé dans la partie 6 du notebook.,nombre entier,années,18 à 70,0
+Annual Income (k$),Revenu annuel,Revenu annuel du client.,nombre entier,milliers de dollars (k$),15 à 137,0
+Spending Score (1-100),Score de dépense,Score attribué par le centre commercial selon les achats du client. Son mode de calcul n'est pas documenté.,nombre entier,"points, de 1 à 100",1 à 99,0
